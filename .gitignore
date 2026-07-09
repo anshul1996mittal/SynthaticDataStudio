@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Omniverse / Isaac Sim / Kit
+*.usd.stagemeta
+*.usda~
+*.usdc.bak
+.kit/
+kit_cache/
+*.log
+*.diagnostics
+compileCommands.json
+Ov_*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.local
+
+# OS
+Desktop.ini
