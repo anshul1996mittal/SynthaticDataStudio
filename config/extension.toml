@@ -1,11 +1,11 @@
 [package]
 version = "1.0.1"
 category = "Simulation"
-title = "SynthaticDataStudio"
-description = ""
-authors = ["NVIDIA"]
+title = "Synthetic Data Studio (Phase 1)"
+description = "Visual authoring layer over NVIDIA Replicator: scene setup, randomization, label management, and synthetic dataset generation through a linear 4-stage UI."
+authors = ["Astra"]
 repository = ""
-keywords = []
+keywords = ["synthetic data", "replicator", "isaac sim", "dataset generation"]
 changelog = "docs/CHANGELOG.md"
 readme = "docs/README.md"
 preview_image = "data/preview.png"
@@ -13,9 +13,10 @@ icon = "data/icon.png"
 writeTarget.kit = true
 
 [dependencies]
-"isaacsim.core.api" = {}
-"isaacsim.gui.components" = {}
 "omni.kit.uiapp" = {}
+"omni.usd" = {}
+"omni.replicator.core" = {}
+"omni.kit.window.filepicker" = {}
 
 [[python.module]]
-name = "SynthaticDataStudio_python"
+name = "astra.synthetic_data_studio"
